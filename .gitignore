@@ -2,6 +2,7 @@ node_modules
 .turbo
 .vercel
 .next
+next-env.d.ts
 dist
 out
 coverage
