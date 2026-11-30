@@ -3,6 +3,7 @@ productName: ShipLead
 artifactName: "${productName}-${version}-${arch}.${ext}"
 directories:
   output: out
+  buildResources: resources
 files:
   - dist/**/*
   - package.json
